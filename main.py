@@ -6,10 +6,14 @@ Gate: UTF-8 text of 1 to 140 characters, not only white space.
 
 import os
 
-# v1 draft: subject + action + place, warm light, camera, detail, color.
+# v2: fill-in slots make it reusable for any subject; every other phrase
+# pins one thing generators get wrong by default -- composition
+# (rule-of-thirds), light direction (golden-hour side light), lens (85mm),
+# focus (shallow depth), surface detail, color grade, and no garbled text.
 PROMPT = (
-    "One subject, one vivid action, one specific place, warm sunset "
-    "light, close-up, shallow depth, detailed texture, cinematic color"
+    "[Subject] mid-[action] in [place], rule-of-thirds, golden-hour "
+    "side light, 85mm, shallow depth, tactile detail, cinematic "
+    "color, no text"
 )
 
 
